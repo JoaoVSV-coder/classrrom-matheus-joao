@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+header{
+    width: 100%;
+    height: 510px;
+    display: flex;
+    justify-content: center;
+}
+
+.retangulo8{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 1215px;
+    height: 316px;
+    margin-top: 158px;
+    border-radius: 20px;
+    background: #464777;
+    background-image: url(./Livros-removebg-preview\ 1.svg);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+
+#imagem_svg1{
+    width: 615px;
+    height: 294px;
+    opacity: 50%;
+}
+
+#texto1{
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    width: 119px;
+    height: 61px;
+    margin-top: 402px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.pai{
+    height: 316px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.filho{
+    height: 300px;
+    margin-right: 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+.retangulo2{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 216px;
+    height: 56px;
+    border-radius: 50px;
+    opacity: 1;
+    background: #FFFFFF;
+}
+
+#texto2 p{
+    opacity: 1;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5DB6FF;
+}
+
+#informacoes p{
+    opacity: 1;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+#info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 31px;
+    opacity: 1;
+    border-width: 1px;
+    background: #464777;
+    border: 1px solid #FFFFFF;
+    border-radius: 20px;
+}
+
+
+
+
+.cards{
+    margin-left: 65px;
+    width: 1215px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardcima{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    align-items: center;
+    width: 229px;
+    height: 102px;
+    border-radius: 20px;
+    opacity: 1;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 0px #00000040;
+}
+
+.cardbaixo{
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 229px;
+    height: 180px;
+    opacity: 1;
+    top: 639px;
+    left: 116px;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 0px #00000040;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.pai_container{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+#container1{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 957px;
+    height: 91px;
+    opacity: 1;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px #00000040;
+}
+
+#container2{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 957px;
+    height: 91px;
+    opacity: 1;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px #00000040;
+}
+
+#container3{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 957px;
+    height: 91px;
+    opacity: 1;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px #00000040;
+}
+
+.texto_container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
